@@ -479,7 +479,7 @@ const ABOUT_HIGHLIGHTS: { icon: string; title: string; text: string }[] = [
   {
     icon: "sparkles",
     title: "Production frontends",
-    text: "2+ years at Ordex building React and Next.js frontends for 10+ client products, including cutting page load from 3.2s to 1.8s and lifting Lighthouse scores from the mid-60s to ~90.",
+    text: "3+ years building React and Next.js products across Intuit, Freshworks and client work, including cutting page load from 3.2s to 1.8s and lifting Lighthouse scores from the mid-60s to ~90.",
   },
   {
     icon: "cpu",
@@ -507,13 +507,13 @@ const ABOUT_PRINCIPLES: { icon: string; title: string; text: string }[] = [
   {
     icon: "square-kanban",
     title: "Built with the team",
-    text: "Two years of agile sprints and Git code review at Ordex: clear pull requests and documentation keep everyone moving.",
+    text: "Agile sprints and Git code review across Intuit and Freshworks: clear pull requests and documentation keep everyone moving.",
   },
 ];
 
 const ABOUT_STATS: { value: string; label: string }[] = [
   { value: "6", label: "Projects live" },
-  { value: "2+", label: "Years of experience" },
+  { value: "3+", label: "Years of experience" },
   { value: "3.78", label: "Master's GPA" },
 ];
 
@@ -565,7 +565,7 @@ const EDUCATION_ITEMS = [
     role: "B.Tech Information Technology",
     meta: "Ahmedabad, India",
     dates: "Aug 2020 – May 2024",
-    bullets: ["CGPA 9.5/10.", "Completed the degree while working full-time as a frontend developer at Ordex."],
+    bullets: ["CGPA 9.5/10.", "Completed the degree while working full-time as a Machine Learning Engineer at Freshworks."],
   },
 ];
 
@@ -801,10 +801,10 @@ export default function Home() {
                   <span className="gradient-animated">the ML systems behind them.</span>
                 </p>
                 <p className="role-line">
-                  Full-stack developer with 2+ years shipping production React and Next.js
-                  apps, now building applied ML systems. Finishing my MS in IT at Arizona
-                  State University (Dec 2026) and looking for new-grad full-stack and ML
-                  engineering roles.
+                  AI/ML engineer with 3+ years building machine learning models, LLM and
+                  RAG systems, and the full-stack products behind them. Finishing my MS
+                  in IT at Arizona State University (Dec 2026) and looking for full-stack
+                  and ML engineering roles.
                 </p>
                 <div className="chips">
                   {["React", "Next.js", "TypeScript", "Python", "AI & ML"].map((chip) => (
