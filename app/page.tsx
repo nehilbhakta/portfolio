@@ -610,7 +610,7 @@ function ContactItems({ copied, onCopyEmail }: { copied: boolean; onCopyEmail: (
         </span>
         <span className="contact-row-text">
           <small>Email</small>
-          <b>nbhakta@asu.edu</b>
+          <b>nehil@myworkmails.com</b>
         </span>
         <span className="contact-row-action">{copied ? "Copied ✓" : "Copy"}</span>
       </button>
@@ -767,7 +767,7 @@ export default function Home() {
 
   const copyEmail = async () => {
     try {
-      await navigator.clipboard.writeText("nbhakta@asu.edu");
+      await navigator.clipboard.writeText("nehil@myworkmails.com");
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {
@@ -824,7 +824,7 @@ export default function Home() {
             <div className="hero-grid">
               <div>
                 <span className="pill">
-                  <span className="dot" /> Open to full-time roles from Jan 2027 · Phoenix, AZ · Open to relocate
+                  <span className="dot" /> Open to full-time roles from Jan 2027 · Tempe, Arizona · Open to relocate
                 </span>
                 <h1>Nehil Bhakta</h1>
                 <p className="tagline">
@@ -1166,7 +1166,7 @@ export default function Home() {
 
       <footer>
         <div className="footer-inner">
-          <span>© 2026 Nehil Bhakta · Phoenix, AZ · Open to relocation across the US</span>
+          <span>© 2026 Nehil Bhakta · Tempe, Arizona · Open to relocation across the US</span>
           <span>
             <a href="https://github.com/nehilbhakta" target="_blank" rel="noreferrer">
               GitHub
@@ -1343,7 +1343,7 @@ export default function Home() {
                   </span>
                   <span className="contact-row-text">
                     <small>Email</small>
-                    <b>nbhakta@asu.edu</b>
+                    <b>nehil@myworkmails.com</b>
                   </span>
                   <span className="contact-row-action">{copied ? "Copied ✓" : "Copy"}</span>
                 </button>
@@ -1377,7 +1377,7 @@ export default function Home() {
                   </span>
                 </a>
               </div>
-              <p className="contact-modal-foot">Phoenix, AZ · Open to relocation across the US</p>
+              <p className="contact-modal-foot">Tempe, Arizona · Open to relocation across the US</p>
             </div>
           </div>
         </div>
