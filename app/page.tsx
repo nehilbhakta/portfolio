@@ -610,7 +610,7 @@ function ContactItems({ copied, onCopyEmail }: { copied: boolean; onCopyEmail: (
         </span>
         <span className="contact-row-text">
           <small>Email</small>
-          <b>nehil@myworkmails.com</b>
+          <b>nehilv2002@gmail.com</b>
         </span>
         <span className="contact-row-action">{copied ? "Copied ✓" : "Copy"}</span>
       </button>
@@ -767,7 +767,7 @@ export default function Home() {
 
   const copyEmail = async () => {
     try {
-      await navigator.clipboard.writeText("nehil@myworkmails.com");
+      await navigator.clipboard.writeText("nehilv2002@gmail.com");
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {
@@ -1343,7 +1343,7 @@ export default function Home() {
                   </span>
                   <span className="contact-row-text">
                     <small>Email</small>
-                    <b>nehil@myworkmails.com</b>
+                    <b>nehilv2002@gmail.com</b>
                   </span>
                   <span className="contact-row-action">{copied ? "Copied ✓" : "Copy"}</span>
                 </button>
