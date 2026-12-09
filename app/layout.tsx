@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Nehil Bhakta — Frontend & Full-Stack Developer",
+  title: "Nehil Bhakta — AI/ML Engineer",
   description:
-    "Portfolio of Nehil Bhakta, full-stack developer (React, Next.js, TypeScript, Python) with 2+ years of production experience and applied ML projects. MS IT, Arizona State University, Dec 2026.",
+    "Portfolio of Nehil Bhakta, AI/ML Engineer (Python, LLM/RAG, FastAPI, XGBoost) with 3+ years of experience building machine learning models, LLM and RAG systems, and full-stack AI products. MS IT, Arizona State University, Dec 2026.",
   openGraph: {
-    title: "Nehil Bhakta — Frontend & Full-Stack Developer",
+    title: "Nehil Bhakta — AI/ML Engineer",
     description:
-      "Portfolio of Nehil Bhakta, full-stack developer (React, Next.js, TypeScript, Python) with 2+ years of production experience and applied ML projects. MS IT, Arizona State University, Dec 2026.",
+      "Portfolio of Nehil Bhakta, AI/ML Engineer (Python, LLM/RAG, FastAPI, XGBoost) with 3+ years of experience building machine learning models, LLM and RAG systems, and full-stack AI products. MS IT, Arizona State University, Dec 2026.",
     url: "https://nehilbhakta-portfolio.vercel.app",
     images: [
       {
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Nehil Bhakta — Frontend & Full-Stack Developer",
+    title: "Nehil Bhakta — AI/ML Engineer",
     description:
-      "Portfolio of Nehil Bhakta, full-stack developer (React, Next.js, TypeScript, Python) with 2+ years of production experience and applied ML projects. MS IT, Arizona State University, Dec 2026.",
+      "Portfolio of Nehil Bhakta, AI/ML Engineer (Python, LLM/RAG, FastAPI, XGBoost) with 3+ years of experience building machine learning models, LLM and RAG systems, and full-stack AI products. MS IT, Arizona State University, Dec 2026.",
     images: ["https://nehilbhakta-portfolio.vercel.app/og-image.png"],
   },
 };

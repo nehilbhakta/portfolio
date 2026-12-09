@@ -423,12 +423,30 @@ const TOOLBOX: { category: string; icon: string; tools: Tool[] }[] = [
     category: "Backend",
     icon: "server",
     tools: [
-      { name: "Node.js", logo: "nodedotjs" },
-      { name: "Express.js", logo: "express" },
       { name: "Python", logo: "python" },
       { name: "FastAPI", logo: "fastapi" },
+      { name: "Flask", glyph: "server" },
       { name: "SQLAlchemy", logo: "sqlalchemy" },
+      { name: "Pydantic", glyph: "braces" },
       { name: "REST API Design", glyph: "braces" },
+      { name: "Redis", glyph: "database" },
+    ],
+  },
+  {
+    category: "Generative AI & LLMs",
+    icon: "sparkles",
+    tools: [
+      { name: "LangChain", glyph: "sparkles" },
+      { name: "LangGraph", glyph: "sparkles" },
+      { name: "OpenAI APIs", glyph: "sparkles" },
+      { name: "Hugging Face", glyph: "sparkles" },
+      { name: "Sentence Transformers", glyph: "cpu" },
+      { name: "FAISS", glyph: "database" },
+      { name: "Pinecone", glyph: "database" },
+      { name: "RAG", glyph: "sparkles" },
+      { name: "AI Agents", glyph: "cpu" },
+      { name: "Prompt Engineering", glyph: "braces" },
+      { name: "Function Calling", glyph: "braces" },
     ],
   },
   {
@@ -447,8 +465,19 @@ const TOOLBOX: { category: string; icon: string; tools: Tool[] }[] = [
     tools: [
       { name: "scikit-learn", glyph: "cpu" },
       { name: "XGBoost", glyph: "trending-up" },
+      { name: "TensorFlow", glyph: "cpu" },
+      { name: "PyTorch", glyph: "cpu" },
+      { name: "Keras", glyph: "cpu" },
+      { name: "BERT", glyph: "sparkles" },
+      { name: "NLP", glyph: "sparkles" },
+      { name: "Transformers", glyph: "sparkles" },
+      { name: "Model Fine Tuning", glyph: "cpu" },
       { name: "Gymnasium (RL)", glyph: "sparkles" },
       { name: "Pandas", glyph: "database" },
+      { name: "NumPy", glyph: "database" },
+      { name: "PySpark", glyph: "database" },
+      { name: "SHAP", glyph: "chart" },
+      { name: "RAGAS", glyph: "chart" },
       { name: "Tableau", glyph: "chart" },
     ],
   },
@@ -457,6 +486,8 @@ const TOOLBOX: { category: string; icon: string; tools: Tool[] }[] = [
     icon: "cloud",
     tools: [
       { name: "AWS (S3, EMR, SageMaker, Lambda, SNS)", logo: "aws" },
+      { name: "CloudWatch", glyph: "cloud" },
+      { name: "MLflow", glyph: "trending-up" },
       { name: "Vercel", glyph: "rocket" },
       { name: "Render", glyph: "server" },
     ],
@@ -469,7 +500,7 @@ const TOOLBOX: { category: string; icon: string; tools: Tool[] }[] = [
       { name: "GitHub", logo: "github" },
       { name: "Docker", logo: "docker" },
       { name: "Linux", logo: "linux" },
-      { name: "Figma", logo: "figma" },
+      { name: "pytest", glyph: "wrench" },
       { name: "Scrum", glyph: "square-kanban" },
     ],
   },
@@ -478,8 +509,8 @@ const TOOLBOX: { category: string; icon: string; tools: Tool[] }[] = [
 const ABOUT_HIGHLIGHTS: { icon: string; title: string; text: string }[] = [
   {
     icon: "sparkles",
-    title: "Production frontends",
-    text: "3+ years building React and Next.js products across Intuit, Freshworks and client work, including cutting page load from 3.2s to 1.8s and lifting Lighthouse scores from the mid-60s to ~90.",
+    title: "AI/ML systems in production",
+    text: "3+ years building machine learning models, LLM and RAG systems, and the full-stack products behind them — LLM prototypes and RAG pipelines at Intuit, and ticket classification, NLP and churn prediction systems at Freshworks.",
   },
   {
     icon: "cpu",
@@ -547,6 +578,7 @@ const WORK_ITEMS = [
       "Developed automated data preprocessing and feature engineering pipelines using Python, SQL, Pandas, NumPy and PySpark, integrating data from PostgreSQL and MongoDB to reduce repetitive data preparation efforts by ~25%.",
       "Implemented semantic search and RAG prototypes during 2024 using LangChain, Sentence Transformers, FAISS and LLM APIs, improving knowledge article relevance by ~15% across customer support queries.",
       "Developed and integrated REST APIs using Flask and FastAPI to expose machine learning predictions, reducing average model inference response times by ~18%.",
+      "Collaborated with frontend developers to integrate machine learning predictions into React.js based internal dashboards, displaying ticket classifications, confidence scores, customer sentiment, and escalation indicators to reduce manual review efforts by approximately 15%.",
       "Managed model training, experiment tracking and deployment workflows using MLflow, AWS SageMaker, EC2, S3, Docker and GitHub Actions, reducing release preparation time by ~20%.",
     ],
   },
@@ -561,11 +593,11 @@ const EDUCATION_ITEMS = [
     bullets: ["GPA 3.78/4.0.", "Coursework in data engineering, analytics and applied machine learning."],
   },
   {
-    org: "Silver Oak University",
+    org: "Aditya Silver Oak Institute of Technology",
     role: "B.Tech Information Technology",
     meta: "Ahmedabad, India",
     dates: "Aug 2020 – May 2024",
-    bullets: ["CGPA 9.5/10.", "Completed the degree while working full-time as a Machine Learning Engineer at Freshworks."],
+    bullets: ["CGPA 9.5/10.", "Joined Freshworks during the third year of undergraduate studies, contributing to machine learning work while completing the bachelor's degree."],
   },
 ];
 
@@ -874,17 +906,18 @@ export default function Home() {
             <h2 className="section-title">Hi, I&apos;m Nehil.</h2>
             <div className="about-grid">
               <div className="about-bio">
-                <span className="about-eyebrow">Frontend · Full-Stack · Data · Applied ML</span>
+                <span className="about-eyebrow">AI/ML · LLM &amp; RAG · Full-Stack AI</span>
                 <p>
-                  I&apos;m a frontend and full-stack developer who likes building products
-                  people actually use — from restaurant waitlists and childcare marketplaces
-                  to dashboards that turn messy data into clear decisions. I started in
-                  UI/UX design, moved into React and Next.js development, and now I&apos;m
-                  finishing my master&apos;s at Arizona State University{" "}
-                  <strong>(GPA 3.78/4.0)</strong>, where I&apos;ve gone deeper into
-                  full-stack systems, data engineering on AWS and applied machine learning. I care most about
-                  the details that make software feel effortless: a clean interface, a fast
-                  interaction, and a backend that just works.
+                  I&apos;m an AI/ML engineer with 3+ years building machine learning models,
+                  LLM and RAG systems, and the full-stack products behind them. At Intuit
+                  I work on LLM prototypes, RAG pipelines and AI agent workflows for
+                  financial document understanding and transaction categorisation; at
+                  Freshworks I built ticket classification, NLP and churn prediction
+                  systems. I&apos;m finishing my master&apos;s in IT at Arizona State
+                  University <strong>(GPA 3.78/4.0)</strong>, where I&apos;ve gone deeper
+                  into cloud architecture, data engineering on AWS and applied machine
+                  learning. I care most about shipping AI that works in a real product:
+                  a model, an API, and an interface people can actually use.
                 </p>
                 <p>
                   Right now I&apos;m shipping work I can show: six projects you can open and
@@ -1291,7 +1324,7 @@ export default function Home() {
                 <img src={avatarSrc} alt="Nehil Bhakta" />
                 <div>
                   <h2>Nehil Bhakta</h2>
-                  <p>Full-stack developer · MS IT @ Arizona State University</p>
+                  <p>AI/ML Engineer · MS IT @ Arizona State University</p>
                 </div>
               </div>
               <div className="contact-modal-status">
