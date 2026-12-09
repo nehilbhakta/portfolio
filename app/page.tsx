@@ -643,6 +643,23 @@ function ContactItems({ copied, onCopyEmail }: { copied: boolean; onCopyEmail: (
           <Icon name="arrow-up-right" size={15} />
         </span>
       </a>
+      <a
+        className="contact-row"
+        href="https://github.com/nehilbhakta"
+        target="_blank"
+        rel="noreferrer"
+      >
+        <span className="contact-row-icon">
+          <img src="/icons/github-white.svg" alt="" />
+        </span>
+        <span className="contact-row-text">
+          <small>GitHub</small>
+          <b>github.com/nehilbhakta</b>
+        </span>
+        <span className="contact-row-action">
+          <Icon name="arrow-up-right" size={15} />
+        </span>
+      </a>
     </div>
   );
 }
